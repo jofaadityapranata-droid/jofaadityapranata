@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jofa Aditya Pranata | Personal Portfolio</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            50: '#f0f9ff',
+                            100: '#e0f2fe',
+                            500: '#0ea5e9',
+                            600: '#0284c7',
+                            700: '#0369a1',
+                            900: '#0c4a6e',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .glow-effect {
+            box-shadow: 0 0 25px -5px rgba(14, 165, 233, 0.3);
+        }
+        .gradient-text {
+            background: linear-gradient(135deg, #38bdf8 0%, #818cf8 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 font-sans antialiased selection:bg-brand-500 selection:text-white">
+
+    <!-- Header Navigation -->
+    <header class="fixed top-0 left-0 right-0 z-50 bg-slate-950/80 backdrop-blur-md border-b border-slate-800/80">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+            <a href="#home" class="text-xl font-bold tracking-tight text-white flex items-center gap-2">
+                <span class="w-3 h-3 rounded-full bg-brand-500 animate-pulse"></span>
+                Jofa<span class="text-brand-500">Aditya</span>
+            </a>
+            
+            <!-- Desktop Nav -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slate-300">
+                <a href="#about" class="hover:text-brand-500 transition-colors">Tentang Saya</a>
+                <a href="#skills" class="hover:text-brand-500 transition-colors">Keahlian</a>
+                <a href="#hobbies" class="hover:text-brand-500 transition-colors">Hobi</a>
+                <a href="#contact" class="hover:text-brand-500 transition-colors">Kontak</a>
+            </nav>
+
+            <!-- Action Button -->
+            <div class="hidden md:flex items-center">
+                <a href="#contact" class="px-4 py-2 text-sm font-semibold rounded-xl bg-brand-500 hover:bg-brand-600 text-white transition-all shadow-lg shadow-brand-500/20">
+                    Hubungi Saya
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle Button -->
+            <button id="menu-btn" class="md:hidden text-slate-300 hover:text-white focus:outline-none" aria-label="Toggle Navigation">
+                <i class="fa-solid fa-bars text-2xl"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-slate-900 border-b border-slate-800 px-4 pt-2 pb-4 space-y-3 text-center">
+            <a href="#about" class="block py-2 text-slate-300 hover:text-brand-500 transition-colors">Tentang Saya</a>
+            <a href="#skills" class="block py-2 text-slate-300 hover:text-brand-500 transition-colors">Keahlian</a>
+            <a href="#hobbies" class="block py-2 text-slate-300 hover:text-brand-500 transition-colors">Hobi</a>
+            <a href="#contact" class="block py-2 text-slate-300 hover:text-brand-500 transition-colors">Kontak</a>
+        </div>
+    </header>
+
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section id="home" class="min-h-[88vh] flex items-center justify-center relative overflow-hidden py-16 px-4">
+            <!-- Background Accent Circles -->
+            <div class="absolute top-1/4 -left-20 w-72 h-72 bg-brand-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute bottom-1/4 -right-20 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-4xl mx-auto text-center relative z-10">
+                <!-- Avatar Placeholder / Tech Badge -->
+                <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-slate-900 border border-slate-800 text-xs font-semibold text-brand-500 mb-8 shadow-sm">
+                    <i class="fa-solid fa-code text-brand-500"></i> Software Enthusiast & Programmer
+                </div>
+
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-extrabold text-white tracking-tight leading-tight mb-6">
+                    Halo, Saya <span class="gradient-text">Jofa Aditya Pranata</span>
+                </h1>
+
+                <p class="text-lg sm:text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+                    Pengembang & Pencinta Teknologi yang berdomisili di Blitar. Bertekad menciptakan solusi digital terbaik melalui baris kode yang bersih dan efektif.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="#contact" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-brand-500 hover:bg-brand-600 text-white font-semibold transition-all shadow-lg shadow-brand-500/25 flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-envelope"></i> Hubungi Saya
+                    </a>
+                    <a href="#skills" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-slate-900 hover:bg-slate-800 border border-slate-800 text-slate-300 font-semibold transition-all flex items-center justify-center gap-2">
+                        <i class="fa-solid fa-laptop-code"></i> Lihat Keahlian
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 bg-slate-900/50 border-y border-slate-800/60">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    
+                    <div class="lg:col-span-5 flex justify-center">
+                        <div class="relative w-64 h-64 sm:w-72 sm:h-72 rounded-3xl bg-slate-900 border border-slate-800 p-6 flex flex-col justify-between shadow-2xl glow-effect">
+                            <div class="flex items-center justify-between">
+                                <span class="text-xs font-mono text-slate-500">DEVELOPER_PROFILE</span>
+                                <i class="fa-solid fa-terminal text-brand-500"></i>
+                            </div>
+                            <div class="my-auto text-center">
+                                <div class="w-20 h-20 mx-auto rounded-full bg-slate-800 border border-slate-700 flex items-center justify-center mb-4">
+                                    <i class="fa-solid fa-user text-3xl text-brand-500"></i>
+                                </div>
+                                <h3 class="text-xl font-bold text-white">Jofa Aditya P.</h3>
+                                <p class="text-xs text-slate-400 mt-1">Kab. Blitar, Jawa Timur</p>
+                            </div>
+                            <div class="text-xs font-mono text-slate-500 text-right">STATUS: AVAILABLE</div>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-7 space-y-6">
+                        <div class="inline-flex items-center gap-2 text-brand-500 font-semibold text-sm">
+                            <i class="fa-solid fa-address-card"></i> Profil Singkat
+                        </div>
+                        <h2 class="text-3xl font-bold text-white tracking-tight">Tentang Saya</h2>
+                        <p class="text-slate-300 leading-relaxed">
+                            Saya adalah individu yang berdedikasi tinggi di bidang teknologi dan pemrograman (*coding*). Berasal dari Kab. Blitar, Jawa Timur, saya selalu antusias mempelajari teknologi baru dan memecahkan tantangan logis melalui penulisan program.
+                        </p>
+                        
+                        <!-- Detail Info List -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800/80">
+                                <div class="text-xs text-slate-400 mb-1 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-location-dot text-brand-500"></i> Domisili & Alamat
+                                </div>
+                                <p class="text-sm font-medium text-slate-200">
+                                    RT.1/RW.1, Sanan Kulon, Kab. Blitar, Jawa Timur
+                                </p>
+                            </div>
+                            
+                            <div class="p-4 rounded-xl bg-slate-900/80 border border-slate-800/80">
+                                <div class="text-xs text-slate-400 mb-1 flex items-center gap-1.5">
+                                    <i class="fa-solid fa-heart text-rose-500"></i> Minat & Hobi
+                                </div>
+                                <p class="text-sm font-medium text-slate-200">
+                                    Coding & Bersepeda (Cycling)
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center max-w-2xl mx-auto mb-16">
+                    <span class="text-brand-500 font-semibold text-sm uppercase tracking-wider">Kemampuan</span>
+                    <h2 class="text-3xl font-bold text-white tracking-tight mt-1">Keahlian & Bidang Utama</h2>
+                    <p class="text-slate-400 mt-3">Bidang utama yang saya minati dan terus saya kembangkan secara konsisten.</p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <!-- Skill Card 1 -->
+                    <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-brand-500/50 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-brand-500/10 text-brand-500 flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-code"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Coding & Logic</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Pemahaman logika pemrograman, pembuatan struktur algoritma, serta penyelesaian masalah secara terstruktur.
+                        </p>
+                    </div>
+
+                    <!-- Skill Card 2 -->
+                    <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-brand-500/50 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-globe"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Web Development</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Membangun antarmuka web modern yang responsif, terstruktur, serta dapat diakses dengan nyaman di berbagai perangkat.
+                        </p>
+                    </div>
+
+                    <!-- Skill Card 3 -->
+                    <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 hover:border-brand-500/50 transition-all group">
+                        <div class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-xl mb-6 group-hover:scale-110 transition-transform">
+                            <i class="fa-solid fa-lightbulb"></i>
+                        </div>
+                        <h3 class="text-xl font-bold text-white mb-2">Continuous Learning</h3>
+                        <p class="text-slate-400 text-sm leading-relaxed">
+                            Selalu terbuka memperlajari *framework*, bahasa pemrograman, dan alat-alat (*tools*) pengembang terbaru.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hobbies Section -->
+        <section id="hobbies" class="py-20 bg-slate-900/50 border-t border-slate-800/60">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <span class="text-brand-500 font-semibold text-sm uppercase tracking-wider">Aktivitas Sehari-hari</span>
+                        <h2 class="text-3xl font-bold text-white tracking-tight mt-1 mb-4">Hobi & Gaya Hidup</h2>
+                        <p class="text-slate-300 leading-relaxed mb-6">
+                            Di luar aktivitas coding, saya sangat menikmati aktivitas **Bersepeda (Cycling)**. Bersepeda membantu menjaga kebugaran fisik, menyegarkan pikiran dari rutinitas layar komputer, serta mengeksplorasi pemandangan alam di sekitar Blitar.
+                        </p>
+                        
+                        <div class="flex items-center gap-4">
+                            <div class="flex items-center gap-2 text-slate-300 text-sm">
+                                <span class="w-2.5 h-2.5 rounded-full bg-emerald-400"></span> Kesehatan Fisik
+                            </div>
+                            <div class="flex items-center gap-2 text-slate-300 text-sm">
+                                <span class="w-2.5 h-2.5 rounded-full bg-brand-400"></span> Refreshing Pikiran
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="flex justify-center">
+                        <div class="w-full max-w-md p-8 rounded-3xl bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 text-center relative overflow-hidden">
+                            <i class="fa-solid fa-bicycle text-7xl text-brand-500/20 absolute -right-4 -bottom-4"></i>
+                            <div class="w-20 h-20 mx-auto rounded-full bg-brand-500/10 text-brand-500 flex items-center justify-center text-3xl mb-4">
+                                <i class="fa-solid fa-bicycle"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold text-white">Gaya Hidup Aktif</h3>
+                            <p class="text-sm text-slate-400 mt-2">
+                                "Menjaga keseimbangan antara kesehatan fisik dan aktivitas berpikir melalui olahraga bersepeda."
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <span class="text-brand-500 font-semibold text-sm uppercase tracking-wider">Hubungi Saya</span>
+                <h2 class="text-3xl sm:text-4xl font-bold text-white tracking-tight mt-1 mb-4">Mari Terhubung</h2>
+                <p class="text-slate-400 max-w-lg mx-auto mb-12">
+                    Ingin berdiskusi mengenai proyek, kolaborasi, atau sekadar menyapa? Jangan ragu untuk menghubungi saya melalui kontak di bawah ini.
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 max-w-2xl mx-auto">
+                    <!-- Email Card -->
+                    <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 text-left flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="w-10 h-10 rounded-lg bg-rose-500/10 text-rose-400 flex items-center justify-center text-lg mb-3">
+                                <i class="fa-solid fa-envelope"></i>
+                            </div>
+                            <h4 class="text-xs uppercase font-semibold text-slate-400 tracking-wider">Email Direct</h4>
+                            <p class="text-sm font-semibold text-slate-100 mt-1 break-all" id="email-text">jofaadityapranata@gmail.com</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <a href="mailto:jofaadityapranata@gmail.com" class="flex-1 py-2 px-3 text-center rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-200 text-xs font-semibold transition-colors">
+                                Kirim Email
+                            </a>
+                            <button onclick="copyToClipboard('jofaadityapranata@gmail.com', 'Email')" class="py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition-colors">
+                                <i class="fa-solid fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Phone / WhatsApp Card -->
+                    <div class="p-6 rounded-2xl bg-slate-900 border border-slate-800 text-left flex flex-col justify-between space-y-4">
+                        <div>
+                            <div class="w-10 h-10 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-lg mb-3">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </div>
+                            <h4 class="text-xs uppercase font-semibold text-slate-400 tracking-wider">Telepon / WhatsApp</h4>
+                            <p class="text-sm font-semibold text-slate-100 mt-1">085606285586</p>
+                        </div>
+                        <div class="flex gap-2">
+                            <a href="https://wa.me/6285606285586" target="_blank" rel="noopener noreferrer" class="flex-1 py-2 px-3 text-center rounded-lg bg-emerald-600 hover:bg-emerald-500 text-white text-xs font-semibold transition-colors">
+                                Chat WhatsApp
+                            </a>
+                            <button onclick="copyToClipboard('085606285586', 'Nomor Handphone')" class="py-2 px-3 rounded-lg bg-slate-800 hover:bg-slate-700 text-slate-300 text-xs font-semibold transition-colors">
+                                <i class="fa-solid fa-copy"></i>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Notification Toast -->
+                <div id="toast" class="fixed bottom-6 right-6 bg-brand-500 text-white px-4 py-2.5 rounded-xl shadow-xl text-sm font-medium opacity-0 transition-opacity duration-300 pointer-events-none flex items-center gap-2">
+                    <i class="fa-solid fa-circle-check"></i> <span id="toast-msg">Teks berhasil disalin!</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="border-t border-slate-800/80 py-8 bg-slate-950">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+            <p>&copy; <span id="year"></span> Jofa Aditya Pranata. All rights reserved.</p>
+            <p class="flex items-center gap-1">
+                Dibuat untuk di-host di <i class="fa-brands fa-github text-slate-400 text-sm ml-1"></i> GitHub Pages
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript Logic -->
+    <script>
+        // Set dynamic current year
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Mobile menu navigation toggle
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Close mobile menu on link click
+        mobileMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+            });
+        });
+
+        // Copy to clipboard fallback function
+        function copyToClipboard(text, label) {
+            const tempInput = document.createElement('input');
+            tempInput.value = text;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            showToast(`${label} berhasil disalin ke papan klip!`);
+        }
+
+        // Show toast notification
+        function showToast(message) {
+            const toast = document.getElementById('toast');
+            const toastMsg = document.getElementById('toast-msg');
+            toastMsg.textContent = message;
+            
+            toast.classList.remove('opacity-0');
+            toast.classList.add('opacity-100');
+
+            setTimeout(() => {
+                toast.classList.remove('opacity-100');
+                toast.classList.add('opacity-0');
+            }, 3000);
+        }
+    </script>
+</body>
+</html>
